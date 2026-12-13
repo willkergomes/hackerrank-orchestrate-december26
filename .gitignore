@@ -1,0 +1,29 @@
+# Generated HackerRank Orchestrate submission artifacts
+/output.csv
+/code.zip
+/agent-trace.zip
+/chat_transcript.zip
+/submission-stage/
+
+# Generated agent caches, per-case traces, batch payloads, and evaluation reports
+/code/cache/
+/code/traces/
+/code/evaluation/sample_evaluation.md
+/code/evaluation/sample_usage_report.md
+
+# Environment files and secrets (keep .env.example templates tracked)
+.env
+.env.*
+!.env.example
+!code/.env.example
+
+# Python / Node / OS / editor artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+.DS_Store
+*.tmp

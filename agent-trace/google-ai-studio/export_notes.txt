@@ -1,0 +1,21 @@
+Google AI Studio Build — Coding-Agent Trace Export Notes
+========================================================
+
+Tool: Google AI Studio Build (hosted browser IDE/coding harness)
+Model: Gemini 4 Neon
+Challenge: HackerRank Orchestrate · December 2026 ("Are the Campaigns Working?")
+Workspace: /app/applet
+
+Hosted-Tool Export Limitation:
+- Google AI Studio Build runs in a hosted browser environment and does not persist raw
+  local CLI JSONL rollout logs (such as ~/.gemini/antigravity/brain/, ~/.claude/projects/,
+  or ~/.codex/sessions/) inside the sandbox container filesystem.
+- Per agent_trace_instructions.md ("Other tools and hosted chats"), this directory stages
+  a sanitized, readable structured session transcript export (`session_transcript.md`)
+  covering the full chronological session from Phase 0 through Phase 6, including user
+  prompts, assistant decisions, tool executions, verification outcomes, and error fixes.
+- All API keys, secrets, environment credential values, and private account details are
+  strictly excluded/redacted.
+- Note: Scored campaign-agent execution traces (500 per-case JSON files recording every
+  deterministic tool invocation and Gemini API call) are packaged inside `code.zip` under
+  `traces/scored/case_*.json`.

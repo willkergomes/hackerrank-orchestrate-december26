@@ -1,0 +1,2 @@
+# Python 3.11+ standard library only (zero external runtime dependencies required).
+# All SQLite, CSV, JSON, HTTP REST (urllib), and concurrency primitives use stdlib.

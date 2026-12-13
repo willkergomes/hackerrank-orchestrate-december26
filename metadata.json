@@ -1,0 +1,8 @@
+{
+  "name": "Are the Campaigns Working? — HackerRank Orchestrate",
+  "description": "Marketing budget allocation agent and dual-layer evaluator for HackerRank Orchestrate December 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
